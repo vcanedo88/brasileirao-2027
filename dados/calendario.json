@@ -1,0 +1,822 @@
+{
+ "fonte": "Calendário do Futebol do Brasil 2027, masculino profissional (CBF, versão de 09/10/2026)",
+ "eventos": [
+  {
+   "data": "2027-01-31",
+   "cat": "est",
+   "nome": "Estadual",
+   "clubes": "todos",
+   "se": 0
+  },
+  {
+   "data": "2027-02-06",
+   "cat": "est",
+   "nome": "Estadual",
+   "clubes": "todos",
+   "se": 0
+  },
+  {
+   "data": "2027-02-14",
+   "cat": "est",
+   "nome": "Estadual",
+   "clubes": "todos",
+   "se": 0
+  },
+  {
+   "data": "2027-02-17",
+   "cat": "lib",
+   "nome": "Libertadores: fase 2, ida",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-02-17",
+   "cat": "rec",
+   "nome": "Recopa: ida",
+   "clubes": [
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-02-21",
+   "cat": "est",
+   "nome": "Estadual",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-02-24",
+   "cat": "lib",
+   "nome": "Libertadores: fase 2, volta",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-02-24",
+   "cat": "rec",
+   "nome": "Recopa: volta",
+   "clubes": [
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-02-24",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: 5ª fase, ida",
+   "clubes": [
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Fortaleza",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-02-28",
+   "cat": "est",
+   "nome": "Estadual",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-03-03",
+   "cat": "lib",
+   "nome": "Libertadores: fase 3, ida",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-03-03",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: 5ª fase, volta",
+   "clubes": [
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Fortaleza",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-03-07",
+   "cat": "est",
+   "nome": "Estadual: última data",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-03-10",
+   "cat": "lib",
+   "nome": "Libertadores: fase 3, volta",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-03-17",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: 5ª fase, ida",
+   "clubes": [
+    "Palmeiras",
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-07",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 1ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-07",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 1ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-07",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 1ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-04-14",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 2ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-14",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 2ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-14",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 2ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-04-21",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: 5ª fase, volta",
+   "clubes": [
+    "Palmeiras",
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-28",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 3ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-28",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 3ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-04-28",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 3ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-05-05",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 4ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-05",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 4ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-05",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 4ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-05-12",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, ida",
+   "clubes": [
+    "Cruzeiro",
+    "Fortaleza",
+    "Flamengo",
+    "Fluminense",
+    "Bahia",
+    "Corinthians"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-05-12",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, ida (1ª janela)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bragantino",
+    "Coritiba",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-05-19",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 5ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-19",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 5ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-19",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 5ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-05-26",
+   "cat": "lib",
+   "nome": "Libertadores: grupos, 6ª rodada",
+   "clubes": [
+    "Bahia",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-26",
+   "cat": "sul",
+   "nome": "Sul-Americana: grupos, 6ª rodada",
+   "clubes": [
+    "Atlético-MG",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-05-26",
+   "cat": "lib",
+   "nome": "Libertadores ou Sul-Americana: grupos, 6ª rodada",
+   "clubes": [
+    "Athletico-PR",
+    "Santos"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-06-02",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, volta",
+   "clubes": [
+    "Cruzeiro",
+    "Fortaleza",
+    "Flamengo",
+    "Fluminense",
+    "Bahia",
+    "Corinthians"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-06-02",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, volta (1ª janela)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bragantino",
+    "Coritiba",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-06-20",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, ida (2ª janela)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bragantino",
+    "Coritiba",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-06-23",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: oitavas, volta (2ª janela)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bragantino",
+    "Coritiba",
+    "Grêmio",
+    "Juventude",
+    "Mirassol",
+    "Novorizontino",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco",
+    "Vila Nova",
+    "Vitória"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-07-21",
+   "cat": "sul",
+   "nome": "Sul-Americana: playoff, ida (se for ao playoff)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-07-28",
+   "cat": "sul",
+   "nome": "Sul-Americana: playoff, volta (se for ao playoff)",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 0
+  },
+  {
+   "data": "2027-08-11",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: oitavas, ida",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-08-18",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: oitavas, volta",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-08-22",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: quartas, ida",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-08-29",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: quartas, volta",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-09-08",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: quartas, ida",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-09-15",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: quartas, volta",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-10-13",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: semifinal, ida",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-10-20",
+   "cat": "lib",
+   "nome": "Libertadores e Sul-Americana: semifinal, volta",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-10-31",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: semifinal, ida",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-11-07",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: semifinal, volta",
+   "clubes": "todos",
+   "se": 1
+  },
+  {
+   "data": "2027-11-18",
+   "cat": "esc",
+   "nome": "Data reservada para jogos adiados",
+   "clubes": "todos",
+   "se": 0
+  },
+  {
+   "data": "2027-11-20",
+   "cat": "sul",
+   "nome": "Sul-Americana: final",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-11-24",
+   "cat": "esc",
+   "nome": "Data reservada para jogos adiados",
+   "clubes": "todos",
+   "se": 0
+  },
+  {
+   "data": "2027-11-27",
+   "cat": "lib",
+   "nome": "Libertadores: final",
+   "clubes": [
+    "Athletico-PR",
+    "Atlético-MG",
+    "Bahia",
+    "Bragantino",
+    "Corinthians",
+    "Coritiba",
+    "Cruzeiro",
+    "Flamengo",
+    "Fluminense",
+    "Grêmio",
+    "Palmeiras",
+    "Santos",
+    "São Paulo",
+    "Vasco"
+   ],
+   "se": 1
+  },
+  {
+   "data": "2027-12-05",
+   "cat": "cbr",
+   "nome": "Copa do Brasil: final",
+   "clubes": "todos",
+   "se": 1
+  }
+ ],
+ "faixas": [
+  {
+   "de": "2027-03-22",
+   "ate": "2027-03-30",
+   "cat": "fifa",
+   "nome": "Data Fifa"
+  },
+  {
+   "de": "2027-06-07",
+   "ate": "2027-06-15",
+   "cat": "fifa",
+   "nome": "Data Fifa"
+  },
+  {
+   "de": "2027-06-24",
+   "ate": "2027-07-25",
+   "cat": "copa",
+   "nome": "Copa do Mundo feminina: Brasileirão parado"
+  },
+  {
+   "de": "2027-09-20",
+   "ate": "2027-10-05",
+   "cat": "fifa",
+   "nome": "Data Fifa"
+  },
+  {
+   "de": "2027-11-08",
+   "ate": "2027-11-16",
+   "cat": "fifa",
+   "nome": "Data Fifa"
+  }
+ ]
+}

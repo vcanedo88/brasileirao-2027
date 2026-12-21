@@ -1,0 +1,20 @@
+[
+ {"id":"libertadores-4","rodadas":[4],"titulo":"Três jogos da 4ª rodada caem no dia de Libertadores e Recopa",
+  "texto":"17/2 é a data-base da 4ª rodada e também das idas da fase 2 da Libertadores (Athletico-PR e Santos) e da Recopa (Palmeiras). Um dos dois jogos tem de mudar de dia.",
+  "jogos":[37,40,34],"curto":"Mesmo dia de Libertadores ou Recopa"},
+ {"id":"libertadores-5","rodadas":[5],"titulo":"O Athletiba depende da Libertadores",
+  "texto":"10/3 é também a volta da fase 3 da Libertadores. Se Athletico-PR ou Santos passarem da fase 2, o jogo deles na 5ª rodada bate com a decisão da vaga nos grupos.",
+  "jogos":[48,50],"curto":"Bate com a fase 3 da Libertadores, se o clube avançar"},
+ {"id":"estadios","rodadas":[19,20],"titulo":"A 19ª rodada desviou da Copa feminina; a 20ª, não",
+  "texto":"Seis clubes jogam em estádios da Copa do Mundo feminina. Na 19ª rodada, cinco deles são visitantes e só o Fluminense é mandante. Como o returno repete a ordem do turno, a 20ª põe Flamengo e Corinthians em casa antes da devolução prevista do Maracanã (30/7) e da Neo Química Arena (29/7).",
+  "jogos":[181,191,193],"curto":"Estádio do mandante ainda cedido à Copa feminina"},
+ {"id":"fifa","rodadas":[8,19,30],"titulo":"Três rodadas podem começar no dia seguinte à Data Fifa",
+  "texto":"A 8ª (31/3), a 19ª (16/6) e a 30ª (6/10) têm como primeira data possível o dia seguinte ao fim da janela de seleções. Quem cede jogadores às seleções pode recebê-los em cima da hora.",
+  "jogos":[],"curto":"Começa no dia seguinte à Data Fifa"},
+ {"id":"playoff","rodadas":[20],"titulo":"A volta da parada é no dia do playoff da Sul-Americana",
+  "texto":"28/7 é a data-base da 20ª rodada e da volta do playoff da Sul-Americana. Só dá para saber quem é atingido depois da fase de grupos, em 26/5.",
+  "jogos":[],"curto":"Mesmo dia do playoff da Sul-Americana"},
+ {"id":"finais","rodadas":[36,37],"titulo":"A 36ª e a 37ª dividem o fim de semana com as finais continentais",
+  "texto":"A final da Sul-Americana é no sábado, 20/11, e a da Libertadores no sábado, 27/11. Finalista brasileiro dificilmente joga a rodada no mesmo fim de semana, e já é a reta final do campeonato.",
+  "jogos":[],"curto":"Mesmo fim de semana de final continental"}
+]

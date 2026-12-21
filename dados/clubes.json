@@ -1,0 +1,209 @@
+{
+ "modelo": {
+  "mu": 0.0928875504852073,
+  "mando": 0.3087057891333858,
+  "nota": "Força dos clubes no fim de 2026 (modelo do canal); Novorizontino, Juventude, Fortaleza e Vila Nova com força estimada a partir da Série B."
+ },
+ "clubes": {
+  "Flamengo": {
+   "slug": "flamengo",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "lat": -22.9068,
+   "lon": -43.1729,
+   "copa": "lib",
+   "ataque": 0.389,
+   "defesa": 0.301
+  },
+  "Fluminense": {
+   "slug": "fluminense",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "lat": -22.9068,
+   "lon": -43.1729,
+   "copa": "lib",
+   "ataque": 0.151,
+   "defesa": 0.083
+  },
+  "Vasco": {
+   "slug": "vasco",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "lat": -22.9068,
+   "lon": -43.1729,
+   "copa": "sul",
+   "ataque": -0.001,
+   "defesa": -0.076
+  },
+  "Palmeiras": {
+   "slug": "palmeiras",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "copa": "lib",
+   "ataque": 0.225,
+   "defesa": 0.375
+  },
+  "São Paulo": {
+   "slug": "sao-paulo",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "copa": "sul",
+   "ataque": -0.106,
+   "defesa": 0.113
+  },
+  "Corinthians": {
+   "slug": "corinthians",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "copa": "sul",
+   "ataque": -0.113,
+   "defesa": 0.085
+  },
+  "Santos": {
+   "slug": "santos",
+   "cidade": "Santos",
+   "uf": "SP",
+   "lat": -23.9608,
+   "lon": -46.3336,
+   "copa": "pre",
+   "ataque": 0.071,
+   "defesa": -0.064
+  },
+  "Bragantino": {
+   "slug": "bragantino",
+   "cidade": "Bragança Paulista",
+   "uf": "SP",
+   "lat": -22.9527,
+   "lon": -46.5419,
+   "copa": "sul",
+   "ataque": -0.029,
+   "defesa": 0.113
+  },
+  "Mirassol": {
+   "slug": "mirassol",
+   "cidade": "Mirassol",
+   "uf": "SP",
+   "lat": -20.8169,
+   "lon": -49.5206,
+   "copa": "",
+   "ataque": -0.151,
+   "defesa": -0.023
+  },
+  "Novorizontino": {
+   "slug": "novorizontino",
+   "cidade": "Novo Horizonte",
+   "uf": "SP",
+   "lat": -21.4683,
+   "lon": -49.2208,
+   "copa": "",
+   "ataque": -0.028,
+   "defesa": -0.128
+  },
+  "Atlético-MG": {
+   "slug": "atletico-mg",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "lat": -19.9167,
+   "lon": -43.9345,
+   "copa": "sul",
+   "ataque": -0.044,
+   "defesa": 0.113
+  },
+  "Cruzeiro": {
+   "slug": "cruzeiro",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "lat": -19.9167,
+   "lon": -43.9345,
+   "copa": "lib",
+   "ataque": 0.187,
+   "defesa": -0.058
+  },
+  "Grêmio": {
+   "slug": "gremio",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "lat": -30.0346,
+   "lon": -51.2177,
+   "copa": "lib",
+   "ataque": -0.134,
+   "defesa": 0.015
+  },
+  "Juventude": {
+   "slug": "juventude",
+   "cidade": "Caxias do Sul",
+   "uf": "RS",
+   "lat": -29.1678,
+   "lon": -51.1794,
+   "copa": "",
+   "ataque": -0.041,
+   "defesa": -0.142
+  },
+  "Athletico-PR": {
+   "slug": "athletico-pr",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "lat": -25.4284,
+   "lon": -49.2733,
+   "copa": "pre",
+   "ataque": 0.137,
+   "defesa": 0.003
+  },
+  "Coritiba": {
+   "slug": "coritiba",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "lat": -25.4284,
+   "lon": -49.2733,
+   "copa": "sul",
+   "ataque": -0.122,
+   "defesa": -0.09
+  },
+  "Bahia": {
+   "slug": "bahia",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "lat": -12.9714,
+   "lon": -38.5014,
+   "copa": "lib",
+   "ataque": 0.045,
+   "defesa": 0.02
+  },
+  "Vitória": {
+   "slug": "vitoria",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "lat": -12.9714,
+   "lon": -38.5014,
+   "copa": "",
+   "ataque": -0.087,
+   "defesa": -0.108
+  },
+  "Fortaleza": {
+   "slug": "fortaleza",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "lat": -3.7319,
+   "lon": -38.5267,
+   "copa": "",
+   "ataque": -0.081,
+   "defesa": -0.182
+  },
+  "Vila Nova": {
+   "slug": "vila-nova",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "lat": -16.6869,
+   "lon": -49.2648,
+   "copa": "",
+   "ataque": -0.074,
+   "defesa": -0.174
+  }
+ }
+}
