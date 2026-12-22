@@ -36,7 +36,7 @@
    "copa": "sul",
    "ataque": -0.001,
    "defesa": -0.076,
-   "objetivo": "sul"
+   "objetivo": "lib"
   },
   "Palmeiras": {
    "slug": "palmeiras",
@@ -80,7 +80,7 @@
    "copa": "pre",
    "ataque": 0.071,
    "defesa": -0.064,
-   "objetivo": "sul"
+   "objetivo": "lib"
   },
   "Bragantino": {
    "slug": "bragantino",
@@ -91,7 +91,7 @@
    "copa": "sul",
    "ataque": -0.029,
    "defesa": 0.113,
-   "objetivo": "lib"
+   "objetivo": "sul"
   },
   "Mirassol": {
    "slug": "mirassol",

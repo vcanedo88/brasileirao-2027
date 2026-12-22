@@ -256,7 +256,7 @@ footer p{margin:0;max-width:760px}
 <li>Outras competições: calendário da CBF para 2027, versão de 09/10/2026. "Se avançar" marca as fases que dependem de resultado.</li>
 <li>Dificuldade: pontos que um time médio da Série A faria contra aquele adversário, com o mando do jogo. Usa a força dos clubes no fim de 2026, do modelo do canal. Novorizontino, Juventude, Fortaleza e Vila Nova têm força estimada a partir da Série B. As contratações de 2027 ainda não entram.</li>
 <li>Tabela planejada: cada clube tem um objetivo e uma meta de pontos. A meta é a pontuação que bastou para o objetivo em pelo menos 8 dos 10 últimos campeonatos (2017 a 2026): 75 para o título, 59 para o G6, 51 para o 12º lugar e 44 para não cair. Cada meta vira uma campanha (22 vitórias, 9 empates e 7 derrotas para o título, por exemplo). As vitórias vão para os jogos mais fáceis e as derrotas para os mais difíceis, pela mesma conta de dificuldade. Em clássico, o mando não conta.</li>
-<li>Objetivo de cada clube: definido pela força no fim de 2026. Os 2 primeiros jogam pelo título, do 3º ao 8º pelo G6, do 9º ao 13º pela Sul-Americana e os outros 7 para ficar. A planejada não é previsão, e a tabela de um clube não depende da de outro.</li>
+<li>Objetivo de cada clube: definido pelo canal. São 2 clubes pelo título, 7 pelo G6, 4 pela Sul-Americana e 7 para ficar na Série A. A planejada não é previsão, e a tabela de um clube não depende da de outro.</li>
 <li>xPTS: pontos esperados pelo xG de cada jogo (FotMob), com a conta de Poisson do canal: 3 × a chance de vencer + 1 × a chance de empatar. Pode diferir um pouco do xPTS que o FotMob publica.</li>
 <li>Viagens: distância em linha reta entre as cidades dos clubes, ida e volta, sempre saindo de casa. Mando fora da cidade do clube mudaria a conta.</li>
 <li>Clássicos: os 12 confrontos entre rivais locais de Rio, São Paulo, Belo Horizonte, Curitiba e Salvador. "Entre grandes" são os jogos entre Flamengo, Fluminense, Vasco, Corinthians, Palmeiras, São Paulo, Santos, Atlético-MG, Cruzeiro e Grêmio.</li>
@@ -265,7 +265,7 @@ footer p{margin:0;max-width:760px}
 <footer><p>Fonte: CBF (tabela básica de 19/12/2026 e calendário de 2027). Contas do canal.</p><span id="atual"></span></footer>
 </div>
 <div class="dica" id="dica" hidden></div>
-<script src="dados.js"></script>
+<script src="dados.js?v=a5cd2c89"></script>
 <script>
 const J=DADOS.jogos,R=DADOS.rodadas,C=DADOS.clubes,T=Object.keys(C).sort((a,b)=>a.localeCompare(b,'pt-BR'));
 const $=s=>document.querySelector(s),DS=['dom','seg','ter','qua','qui','sex','sáb'],MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];

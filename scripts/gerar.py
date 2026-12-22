@@ -5,9 +5,11 @@ Para atualizar: edite dados/jogos.csv (data, hora, estádio, TV, placar, xG do F
 """
 import csv
 import datetime as dt
+import hashlib
 import json
 import math
 import pathlib
+import re
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
@@ -106,5 +108,11 @@ saida = {
 }
 (RAIZ / "dados.js").write_text("const DADOS=" + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                encoding="utf-8")
+# O endereço do dados.js muda junto com o conteúdo, para o navegador não misturar a página nova com dados antigos
+versao = hashlib.md5((RAIZ / "dados.js").read_bytes()).hexdigest()[:8]
+pagina = (RAIZ / "index.html").read_text(encoding="utf-8")
+nova, n = re.subn(r'src="dados\.js(\?v=\w+)?"', f'src="dados.js?v={versao}"', pagina)
+assert n == 1, "não achei o dados.js na página"
+(RAIZ / "index.html").write_text(nova, encoding="utf-8")
 print("dados.js gerado:", len(saida_jogos), "jogos,", sum("gm" in x for x in saida_jogos), "com placar,",
       sum("d" in x for x in saida_jogos), "com data confirmada")
