@@ -13,7 +13,8 @@
    "lon": -43.1729,
    "copa": "lib",
    "ataque": 0.389,
-   "defesa": 0.301
+   "defesa": 0.301,
+   "objetivo": "tit"
   },
   "Fluminense": {
    "slug": "fluminense",
@@ -23,7 +24,8 @@
    "lon": -43.1729,
    "copa": "lib",
    "ataque": 0.151,
-   "defesa": 0.083
+   "defesa": 0.083,
+   "objetivo": "lib"
   },
   "Vasco": {
    "slug": "vasco",
@@ -33,7 +35,8 @@
    "lon": -43.1729,
    "copa": "sul",
    "ataque": -0.001,
-   "defesa": -0.076
+   "defesa": -0.076,
+   "objetivo": "sul"
   },
   "Palmeiras": {
    "slug": "palmeiras",
@@ -43,7 +46,8 @@
    "lon": -46.6333,
    "copa": "lib",
    "ataque": 0.225,
-   "defesa": 0.375
+   "defesa": 0.375,
+   "objetivo": "tit"
   },
   "São Paulo": {
    "slug": "sao-paulo",
@@ -53,7 +57,8 @@
    "lon": -46.6333,
    "copa": "sul",
    "ataque": -0.106,
-   "defesa": 0.113
+   "defesa": 0.113,
+   "objetivo": "sul"
   },
   "Corinthians": {
    "slug": "corinthians",
@@ -63,7 +68,8 @@
    "lon": -46.6333,
    "copa": "sul",
    "ataque": -0.113,
-   "defesa": 0.085
+   "defesa": 0.085,
+   "objetivo": "sul"
   },
   "Santos": {
    "slug": "santos",
@@ -73,7 +79,8 @@
    "lon": -46.3336,
    "copa": "pre",
    "ataque": 0.071,
-   "defesa": -0.064
+   "defesa": -0.064,
+   "objetivo": "sul"
   },
   "Bragantino": {
    "slug": "bragantino",
@@ -83,7 +90,8 @@
    "lon": -46.5419,
    "copa": "sul",
    "ataque": -0.029,
-   "defesa": 0.113
+   "defesa": 0.113,
+   "objetivo": "lib"
   },
   "Mirassol": {
    "slug": "mirassol",
@@ -93,7 +101,8 @@
    "lon": -49.5206,
    "copa": "",
    "ataque": -0.151,
-   "defesa": -0.023
+   "defesa": -0.023,
+   "objetivo": "per"
   },
   "Novorizontino": {
    "slug": "novorizontino",
@@ -103,7 +112,8 @@
    "lon": -49.2208,
    "copa": "",
    "ataque": -0.028,
-   "defesa": -0.128
+   "defesa": -0.128,
+   "objetivo": "per"
   },
   "Atlético-MG": {
    "slug": "atletico-mg",
@@ -113,7 +123,8 @@
    "lon": -43.9345,
    "copa": "sul",
    "ataque": -0.044,
-   "defesa": 0.113
+   "defesa": 0.113,
+   "objetivo": "lib"
   },
   "Cruzeiro": {
    "slug": "cruzeiro",
@@ -123,7 +134,8 @@
    "lon": -43.9345,
    "copa": "lib",
    "ataque": 0.187,
-   "defesa": -0.058
+   "defesa": -0.058,
+   "objetivo": "lib"
   },
   "Grêmio": {
    "slug": "gremio",
@@ -133,7 +145,8 @@
    "lon": -51.2177,
    "copa": "lib",
    "ataque": -0.134,
-   "defesa": 0.015
+   "defesa": 0.015,
+   "objetivo": "sul"
   },
   "Juventude": {
    "slug": "juventude",
@@ -143,7 +156,8 @@
    "lon": -51.1794,
    "copa": "",
    "ataque": -0.041,
-   "defesa": -0.142
+   "defesa": -0.142,
+   "objetivo": "per"
   },
   "Athletico-PR": {
    "slug": "athletico-pr",
@@ -153,7 +167,8 @@
    "lon": -49.2733,
    "copa": "pre",
    "ataque": 0.137,
-   "defesa": 0.003
+   "defesa": 0.003,
+   "objetivo": "lib"
   },
   "Coritiba": {
    "slug": "coritiba",
@@ -163,7 +178,8 @@
    "lon": -49.2733,
    "copa": "sul",
    "ataque": -0.122,
-   "defesa": -0.09
+   "defesa": -0.09,
+   "objetivo": "per"
   },
   "Bahia": {
    "slug": "bahia",
@@ -173,7 +189,8 @@
    "lon": -38.5014,
    "copa": "lib",
    "ataque": 0.045,
-   "defesa": 0.02
+   "defesa": 0.02,
+   "objetivo": "lib"
   },
   "Vitória": {
    "slug": "vitoria",
@@ -183,7 +200,8 @@
    "lon": -38.5014,
    "copa": "",
    "ataque": -0.087,
-   "defesa": -0.108
+   "defesa": -0.108,
+   "objetivo": "per"
   },
   "Fortaleza": {
    "slug": "fortaleza",
@@ -193,7 +211,8 @@
    "lon": -38.5267,
    "copa": "",
    "ataque": -0.081,
-   "defesa": -0.182
+   "defesa": -0.182,
+   "objetivo": "per"
   },
   "Vila Nova": {
    "slug": "vila-nova",
@@ -203,7 +222,8 @@
    "lon": -49.2648,
    "copa": "",
    "ataque": -0.074,
-   "defesa": -0.174
+   "defesa": -0.174,
+   "objetivo": "per"
   }
  }
 }

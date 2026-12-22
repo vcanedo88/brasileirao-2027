@@ -1,0 +1,38 @@
+[
+ {
+  "id": "tit",
+  "nome": "Título",
+  "curto": "Título",
+  "v": 22,
+  "e": 9,
+  "d": 7,
+  "pontos": 75
+ },
+ {
+  "id": "lib",
+  "nome": "Libertadores (G6)",
+  "curto": "Libertadores",
+  "v": 16,
+  "e": 11,
+  "d": 11,
+  "pontos": 59
+ },
+ {
+  "id": "sul",
+  "nome": "Sul-Americana (12º)",
+  "curto": "Sul-Americana",
+  "v": 13,
+  "e": 12,
+  "d": 13,
+  "pontos": 51
+ },
+ {
+  "id": "per",
+  "nome": "Ficar na Série A",
+  "curto": "Permanência",
+  "v": 11,
+  "e": 11,
+  "d": 16,
+  "pontos": 44
+ }
+]

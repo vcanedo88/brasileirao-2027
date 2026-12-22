@@ -1,7 +1,7 @@
 """Lê dados/ e gera dados.js, o único arquivo de dados que a página usa.
 
 Uso: python3 scripts/gerar.py
-Para atualizar: edite dados/jogos.csv (data, hora, estádio, TV, placar) e rode de novo.
+Para atualizar: edite dados/jogos.csv (data, hora, estádio, TV, placar, xG do FotMob) e rode de novo.
 """
 import csv
 import datetime as dt
@@ -15,6 +15,7 @@ DADOS = RAIZ / "dados"
 base = json.loads((DADOS / "clubes.json").read_text(encoding="utf-8"))
 CLUBES, MODELO = base["clubes"], base["modelo"]
 CAL = json.loads((DADOS / "calendario.json").read_text(encoding="utf-8"))
+OBJETIVOS = json.loads((DADOS / "objetivos.json").read_text(encoding="utf-8"))
 ALERTAS = json.loads((DADOS / "alertas.json").read_text(encoding="utf-8"))
 jogos = list(csv.DictReader(open(DADOS / "jogos.csv", encoding="utf-8")))
 rodadas = list(csv.DictReader(open(DADOS / "rodadas.csv", encoding="utf-8")))
@@ -49,6 +50,13 @@ def pontos_time_medio(adversario, em_casa):
     return 3 * vitoria + empate
 
 
+def xpts(xg_pro, xg_contra):
+    """Pontos esperados a partir do xG do jogo (Poisson): 3 x chance de vencer + 1 x chance de empatar."""
+    p = [(poisson(xg_pro, i), poisson(xg_contra, i)) for i in range(14)]
+    vitoria = sum(p[i][0] * p[j][1] for i in range(14) for j in range(i))
+    return 3 * vitoria + sum(a * b for a, b in p)
+
+
 def km(a, b):
     a, b = CLUBES[a], CLUBES[b]
     la, lb = math.radians(a["lat"]), math.radians(b["lat"])
@@ -59,6 +67,8 @@ def km(a, b):
 
 # ---- conferências: a tabela tem de fechar antes de ir para o ar
 assert len(jogos) == 380, "são 380 jogos"
+for o in OBJETIVOS:
+    assert o["v"] + o["e"] + o["d"] == 38 and 3 * o["v"] + o["e"] == o["pontos"], f"campanha de {o['nome']} não fecha"
 assert len({(j["mandante"], j["visitante"]) for j in jogos}) == 380, "jogo repetido"
 for n in range(1, 39):
     em_campo = [t for j in jogos if int(j["rodada"]) == n for t in (j["mandante"], j["visitante"])]
@@ -79,17 +89,20 @@ for j in jogos:
             item[chave] = j[campo].strip()
     if j["gols_mandante"].strip() and j["gols_visitante"].strip():
         item["gm"], item["gv"] = int(j["gols_mandante"]), int(j["gols_visitante"])
+        if j["xg_mandante"].strip() and j["xg_visitante"].strip():
+            xm, xv = (float(j[c].replace(",", ".")) for c in ("xg_mandante", "xg_visitante"))
+            item.update(xm=xm, xv=xv, pm=round(xpts(xm, xv), 3), pv=round(xpts(xv, xm), 3))
     saida_jogos.append(item)
 
 viagem = {t: round(sum(2 * km(t, j["mandante"]) for j in jogos if j["visitante"] == t)) for t in CLUBES}
-clubes = {t: {"s": c["slug"], "uf": c["uf"], "ci": c["cidade"], "copa": c["copa"], "km": viagem[t],
+clubes = {t: {"s": c["slug"], "uf": c["uf"], "ci": c["cidade"], "copa": c["copa"], "obj": c["objetivo"], "km": viagem[t],
               "pc": round(pontos_time_medio(t, True), 4), "pf": round(pontos_time_medio(t, False), 4)}
           for t, c in CLUBES.items()}
 saida = {
     "gerado": dt.date.today().isoformat(),
     "jogos": saida_jogos,
     "rodadas": [{"r": int(x["rodada"]), "b": x["data_base"], "d": x["datas_possiveis"].split()} for x in rodadas],
-    "clubes": clubes, "eventos": CAL["eventos"], "faixas": CAL["faixas"], "alertas": ALERTAS,
+    "clubes": clubes, "eventos": CAL["eventos"], "faixas": CAL["faixas"], "alertas": ALERTAS, "objetivos": OBJETIVOS,
 }
 (RAIZ / "dados.js").write_text("const DADOS=" + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                encoding="utf-8")
